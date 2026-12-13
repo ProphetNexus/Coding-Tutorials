@@ -15,7 +15,8 @@ my_tuple = (10, 20, 30)     # tuple (ordered, immutable)
 my_range = range(5)         # range (sequence of numbers: 0 to 4)
 
 # Mapping Type
-my_dict = {"name": "Alice", "age": 30}  # dict (key-value pairs)
+my_dict = {"name": "Alice", # dict (key-value pairs)
+           "age": 30}
 
 # Set Types
 my_set = {1, 2, 3, 3}       # set (unordered, unique items -> {1, 2, 3})
